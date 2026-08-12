@@ -6,7 +6,7 @@
 @end
 
 @interface UIWindow (NewiOSMethods)
--(instancetype) initWithWindowScene:(UIScene *)scene;
+-(instancetype) initWithWindowScene:(UIWindowScene *)scene;
 @end
 
 @interface UIApplication (NewiOSMethods)
