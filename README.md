@@ -1,3 +1,5 @@
+
+
 # libcolorpicker
 [<img src="http://git.pixelfiredev.com/ci/projects/3/status.png?ref=master">](http://git.pixelfiredev.com/ci/projects/3?ref=master)
 
@@ -202,7 +204,7 @@ Next, Add the following to to your Preference Bundle's PSListController @impleme
 
 ## Getting the color from the plist:
 
-To get the color from your tweak you can use the `UIColor *colorFromDefaultsWithKey(NSString *defaults, NSString *key, NSString *fallback)` function found in __libcolorpicker.mm__
+To get the color from your tweak you can use the `UIColor *colorFromDefaultsWithKey(NSString *defaults, NSString *key, NSString *fallback)` function found in __libcolorpicker.h__
 
 First you need to define the function in your header (.h) file:
 `UIColor *colorFromDefaultsWithKey(NSString *defaults, NSString *key, NSString *fallback);`
